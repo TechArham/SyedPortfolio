@@ -1,0 +1,23 @@
+Skills & Technologies
+
+Programming & Scripting
+
+SQL | JavaScript | Python (Basic) | Anaconda | Pandas
+
+Web Development
+Next.js | Tailwind CSS | HTML | CSS
+
+Enterprise Systems & Platforms
+PeopleSoft Financials & ERP  | FleetWave | ServiceNow |SharePoint |Holman Fleet | samsara
+
+Databases & Data Management
+SQL Server | MongoDB
+
+Automation & CI/CD Tools
+GitHub Actions | N8N | GoHighLevel | HubSpot | Salesforce | VPS Hosting
+
+Project Management & Collaboration
+Jira | Confluence | SharePoint | Teams
+
+Other Skills
+System Testing | Business Process Analysis | Workflow Automation | End-User Training | Change Management

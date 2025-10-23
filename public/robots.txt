@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin    # Disallow crawling of admin pages
+Disallow: /api      # Disallow crawling of API routes
+Disallow: /_next    # Disallow crawling of Next.js internal files
+Disallow: /static   # Disallow crawling of static assets
+
+# Allow crawling of everything else
+Allow: 
